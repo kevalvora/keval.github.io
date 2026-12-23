@@ -1,0 +1,960 @@
+<!DOCTYPE html>
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>Keval Vora - Publications</title>
+<meta name="description" content="Keval Vora">
+<meta name="keywords" content="Data Systems, Big Data, Graph Processing, Streaming graph, Stream Processing, Consistency">
+
+<script src="./contents/prettybox.js" type="text/javascript"></script>
+<link rel="stylesheet" type="text/css" href="./contents/bstyle.css" title="wsite-theme-css">
+<link rel="icon" type="image/png" href="./contents/bk.png"/>
+
+<style type="text/css"></style></head>
+<body class="no-header-page  wsite-theme-light wsite-page-index">
+<div id="fadder" class="fade" onClick="lightbox_close();"></div>
+<div id="total-wrapper">
+  <div class="top-background">
+	<div id="nav-wrap">
+		<div class="container header-align-outer">
+				<div class="header-align-inner">
+					<div class="nav-container">
+						<ul>
+							<li style="position: relative;"><a href="index.htm" style="position: relative;">Home</a></li>
+							<li id="active" style="position: relative;"><a href="publications.htm" style="position: relative;">Publications</a></li>
+							<!--<li style="position: relative;"><a href="students.htm" style="position: relative;">Students</a></li>-->
+              <li style="position: relative;"><a href="activities.htm" style="position: relative;">Activities</a></li>
+						</ul>
+					</div>
+				</div><!-- end header align inner -->
+	  </div><!-- end container -->
+	</div><!-- end nav-wrap -->
+	</div><!-- end top background -->
+	<div id="main-wrap">
+	  <div class="container">
+		<div id="wsite-content">
+<div><div align="left" style="width: 100%; overflow-y: hidden;">
+<!--<ol start="1"><li class="tinypara">asd</li><li class="tinypara">sss</li></ol>-->
+<br/>
+<table>
+  <tbody>
+
+<!-- <tr><td colspan="2"><span class="tdbig tdcolor">GRAPH PROCESSING</span><br></td> </tr> -->
+  <tr>
+        <td class="para tdtopright" style="padding-right: 10px; border-right: .5px solid #a8a8a8;"><b>OOPSLA '26</b><br></td>
+    <td class="para" style="padding-left: 10px;">
+	Synthesizing Graph Queries from Demonstrations<br>
+	Xiaoyu Liu, Qikang Liu, Evan Dyce, Keval Vora, and Yuepeng Wang<br>
+	Proceedings of the ACM on Programming Languages,<br>
+	Volume 10, Issue OOPSLA, Article 392, Pages 392:1-392:28, Oakland, California, October 2026. 
+
+      &nbsp;&nbsp;&nbsp;
+    [&nbsp;<a href="javascript:void(0)" onclick="lightbox_open('light29', 'fadder');">Abstract</a>&nbsp;]
+    [&nbsp;<a href="contents/papers/dminer-oopsla26.pdf" target="_blank" title="">Paper</a>&nbsp;]
+    <!--
+    <br>
+    <a href="https://github.com/pdclab/farlock" target="_blank" title="">FARLock on GitHub</a>
+    -->
+
+    <div id="light29" class="light tdlightpadded">
+      <div class="tdborderbottom tdcolor tdbig tdlightpadded tdcenter">Synthesizing Graph Queries from Demonstrations</div>
+      <div class="tdlightpadded para scrollable">
+	Writing graph queries is challenging for non-experts due to the complexity of graph data models and the need to identify proper graph patterns. While recent research has advanced query synthesis for relational and document databases, the problem of synthesizing graph queries remains under-explored. We present a novel approach for synthesizing graph queries from computation demonstrations, where users specify the desired output through expressions over properties of input graphs. Our method addresses the challenge of inferring meaningful graph patterns for matching and efficiently constructing the remaining components of the query. Specifically, we combine graph mining, which identifies candidate patterns across input graphs, with deduction-based pruning, which guides an efficient synthesis of the filtering predicate and return clause. We have implemented our approach in a tool called <span style="font-variant: small-caps;">DMiner</span> and evaluated it on 90 benchmarks. Experimental results show that <span style="font-variant: small-caps;">DMiner</span> successfully synthesizes desired queries for 87 benchmarks, with an average synthesis time of 0.6 seconds per query. This outperforms both enumerative search and LLM baselines. We also conducted a user study, which shows that users can provide demonstrations with modest effort and 87.5% of the provided demonstrations are sufficient for <span style="font-variant: small-caps;">DMiner</span> to synthesize the desired query.
+	</div>
+      </div>
+    </div>
+    </td>
+
+  </tr>
+
+  <tr>
+        <td class="para tdtopright" style="padding-right: 10px; border-right: .5px solid #a8a8a8;"><b>OOPSLA '26</b></td>
+    <td class="para" style="padding-left: 10px;">
+        Geo: A Query Rewrite Framework for Graph Pattern Mining<br>
+	Nazanin Yousefian, Kasra Jamshidi, Keval Vora, and Anders Miltner <br>
+        Proceedings of the ACM on Programming Languages, <br>
+	Volume 10, Issue OOPSLA, Article 131, Pages 131:1-131:29, Oakland, California, October 2026.
+
+      &nbsp;&nbsp;&nbsp;
+    [&nbsp;<a href="javascript:void(0)" onclick="lightbox_open('light26', 'fadder');">Abstract</a>&nbsp;]
+    [&nbsp;<a href="./contents/papers/geo-oopsla26.pdf" target="_blank" title="">Paper</a>&nbsp;]
+
+    <div id="light26" class="light tdlightpadded">
+      <div class="tdborderbottom tdcolor tdbig tdlightpadded tdcenter">Geo: A Query Rewrite Framework for Graph Pattern Mining</div>
+      <div class="tdlightpadded para scrollable">
+        Graph pattern mining is important for analyzing graph data. Graph mining systems typically require answering pattern matching queries, which involve solving the NP-complete subgraph isomorphism problem. To address this, domain experts often develop custom pattern matching query optimization strategies based on exploiting substructural similarities across different patterns. While these optimizers can be effective, their development is challenging due to the complex structural properties of the patterns (e.g., subsymmetries), which are difficult to address. This complexity limits the exploration of interactions between different optimization strategies and restricts experts from continuously improving the optimizers—such as by incorporating additional custom or general pattern-based equivalences over time.
+
+<br><br>
+
+In this paper, we present a programmable pattern matching query optimizer called <span style="font-variant: small-caps;">Geo</span>, which automatically manages the interactions between various equivalences, ensures the optimizations maintain correctness of results, and simplifies the management of substructure equivalences. <span style="font-variant: small-caps;">Geo</span> exposes a simple but flexible language for expressing pattern equivalences as rewrite rules. By maintaining canonical representations of generated patterns during equality saturation, <span style="font-variant: small-caps;">Geo</span> avoids issues arising from syntactic differences in isomorphic patterns. Additionally, we develop <i>embedded reconstructablility</i> (<span style="font-variant: small-caps;">EmRec</span>) that tracks provenance across equivalences to ensure various reconstructability needs of desired outputs. Our evaluation demonstrates that <span style="font-variant: small-caps;">Geo</span> can discover novel query equivalences through complex composition of various rewrite rules, enabling our optimized queries to achieve a cost reduction of up to 99% compared to the queries in prior work. We further test <span style="font-variant: small-caps;">Geo</span>’s effectiveness at speeding up practical graph mining problems by using it in two representative case studies – approximate pattern matching and quasi-clique mining, and find it is highly effective at optimizing these tasks, enabling cost reductions of up to 71%.
+	</div>
+      </div>
+    </div>
+    </td>
+
+  </tr>
+
+
+
+
+  <tr>
+        <td class="para tdtopright" style="padding-right: 10px; border-right: .5px solid #a8a8a8;"><b>OSDI '26</b><br></td>
+    <td class="para" style="padding-left: 10px;">
+	FARLock: Asymmetric RDMA Locking Made Fair<br>
+	Yuehao Hu, Jiatang Zhou, Tianzheng Wang, and Keval Vora<br>
+	USENIX Symposium on Operating Systems Design and Implementation,<br>
+	Pages 1531-1545, Seattle, Washington, July 2026.
+
+      &nbsp;&nbsp;&nbsp;
+    [&nbsp;<a href="javascript:void(0)" onclick="lightbox_open('light28', 'fadder');">Abstract</a>&nbsp;]
+    [&nbsp;<a href="https://www.usenix.org/system/files/osdi26-hu-yuehao.pdf" target="_blank" title="">Paper</a>&nbsp;]
+    [&nbsp;<a href="https://www.usenix.org/conference/osdi26/presentation/hu-yuehao" target="_blank" title="">Video</a>&nbsp;]
+    [&nbsp;<a href="https://www.usenix.org/system/files/osdi26_slides-hu_yuehao.pdf" target="_blank" title="">Presentation</a>&nbsp;]
+    <br>
+    <a href="https://github.com/pdclab/farlock" target="_blank" title=""><table><tr><td valign="bottom"><img src="./contents/farlock_logo.png" alt="FARLock" class="galleryImageBorder wsite-image" height="25"></td><td valign="center">on GitHub</td></tr></table></a>
+
+
+
+    <div id="light28" class="light tdlightpadded">
+      <div class="tdborderbottom tdcolor tdbig tdlightpadded tdcenter">FARLock: Asymmetric RDMA Locking Made Fair</div>
+      <div class="tdlightpadded para scrollable">
+        Distributed locking is essential for coordinating access to shared resources in modern RDMA-based distributed systems. While state-of-the-art RDMA locks can deliver high-performance by introducing asymmetry (i.e., treating requests that are local and remote to the lock differently), they often trade off fairness as they fail to grant locks in the expected first-come first-serve manner. This can lead to long delays for critical tasks, missing service level objectives.
+	<br><br>
+	We present FARLock, a fast and fair RDMA lock to solve this problem. Drawing inspiration from ticket and MCS locks, FARLock employs tickets and MCS-style handover to ensure that locks are granted strictly by arrival order. Through careful coordination between request queues and the ticket, FARLock provides strong fairness semantics with high performance. Our evaluation on a range of workloads shows that FARLock guarantees fairness and achieves lower latencies compared to prior state-of-the-art. Incorporating FARLock in a recent RDMA-based distributed indexing solution improves its query tail latencies.
+	</div>
+      </div>
+    </div>
+    </td>
+
+  </tr>
+
+    <tr>
+        <td class="para tdtopright" style="padding-right: 10px; border-right: .5px solid #a8a8a8;"><b>SeQureDB '26</b></td>
+    <td class="para" style="padding-left: 10px;">
+        Estimating Power-Law Exponent with Edge Differential Privacy<br>
+	Adam Tan, Mohamed Hefny, and Keval Vora<br>
+	Proceedings of the ACM SIGMOD Workshop on Secure and Private Data Management (SeQureDB),<br>
+	9 pages, Bengaluru, India, May 2026.
+
+      &nbsp;&nbsp;&nbsp;
+    [&nbsp;<a href="javascript:void(0)" onclick="lightbox_open('light27', 'fadder');">Abstract</a>&nbsp;]
+    [&nbsp;<a href="./contents/papers/powerlaw-sequredb26.pdf" target="_blank" title="">Paper</a>&nbsp;]
+    [&nbsp;<a href="https://arxiv.org/abs/2604.20274" target="_blank" title="">Long Version</a>&nbsp;]
+
+    <div id="light27" class="light tdlightpadded">
+      <div class="tdborderbottom tdcolor tdbig tdlightpadded tdcenter">Estimating Power-Law Exponent with Edge Differential Privacy</div>
+      <div class="tdlightpadded para scrollable">
+        Many real-world graphs have degree distributions that are well approximated by a power-law, and the corresponding scaling parameter &alpha; provides a compact summary of that structure which is useful for graph analysis and system optimization. When graphs contain sensitive relationship data, &alpha; must be estimated without revealing information about individual edges. This paper studies power-law exponent estimation under edge differential privacy. Instead of first releasing a noisy degree distribution and then fitting a power-law model, we propose privatizing only the low-dimensional sufficient statistics needed to estimate &alpha;, thereby avoiding the high distortion introduced by traditional approaches. Using these released statistics, we support both discrete approximation and likelihood-based numerical optimization for efficient parameter estimation. We develop edge-DP algorithms for both centralized and local DP models, compare degree release and log-statistic release in the local setting, and evaluate the resulting methods on various graph datasets across multiple privacy budgets and tail-cutoff settings.
+
+	</div>
+      </div>
+    </div>
+    </td>
+
+  </tr>
+
+  <tr>
+        <td class="para tdtopright" style="padding-right: 10px; border-right: .5px solid #a8a8a8;"><b>CDC '25</b></td>
+    <td class="para" style="padding-left: 10px;">
+        Threshold Strategy for a Leaking Corner-Free Hamilton-Jacobi Reachability with System Decomposition Method<br>
+        Chong He, Mugilan Mariappan, Keval Vora, and Mo Chen <br>
+	IEEE Conference on Decision and Control, <br>
+        Pages 1720-1726, Rio de Janeiro, Brazil, December 2025. 
+
+      &nbsp;&nbsp;&nbsp;
+
+    [&nbsp;<a href="javascript:void(0)" onclick="lightbox_open('light25', 'fadder');">Abstract</a>&nbsp;]
+    [&nbsp;<a href="./contents/papers/leaking-cdc25.pdf" target="_blank" title="">Paper</a>&nbsp;]
+
+      <div id="light25" class="light tdlightpadded">
+	<div class="tdborderbottom  tdcolor tdbig tdlightpadded tdcenter">Threshold Strategy for a Leaking Corner-Free Hamilton-Jacobi Reachability with System Decomposition Method</div>
+      <div class="tdlightpadded para scrollable">
+      Hamilton-Jacobi (HJ) Reachability is widely used to compute value functions for states satisfying specific control objectives. However, it becomes intractable for high-dimensional problems due to the curse of dimensionality. Dimensionality reduction approaches are essential for mitigating this challenge, whereas they could introduce the "leaking corner issue", leading to inaccuracies in the results. In this paper, we define the "leaking corner issue" in terms of value functions, propose and prove a necessary condition for its occurrence. We then use these theoretical contributions to introduce a new local updating method that efficiently corrects inaccurate value functions while maintaining the computational efficiency of the dimensionality reduction approaches. We demonstrate the effectiveness of our method through numerical simulations. Although we validate our method with the self-contained subsystem decomposition (SCSD), our approach is applicable to other dimensionality reduction techniques that introduce the "leaking corners".
+	</div>
+      </div>
+    </div>
+
+    </td>
+
+  </tr>
+
+
+    <tr>
+        <td class="para tdtopright" style="padding-right: 10px; border-right: .5px solid #a8a8a8;"><b>EuroSys '24</b></td>
+    <td class="para" style="padding-left: 10px;">
+        Contigra: Graph Mining with Containment Constraints<br>
+        Joanna Che, Kasra Jamshidi, and Keval Vora <br>
+	European Conference on Computer Systems, <br>
+        Pages 50-65, Athens, Greece, April 2024. 
+
+      &nbsp;&nbsp;&nbsp;
+
+    [&nbsp;<a href="javascript:void(0)" onclick="lightbox_open('light24', 'fadder');">Abstract</a>&nbsp;]
+    [&nbsp;<a href="./contents/papers/contigra-eurosys24.pdf" target="_blank" title="">Paper</a>&nbsp;]
+    [&nbsp;<a href="./contents/talks/Contigra-EuroSys24.pdf" target="_blank" title="">Presentation</a>&nbsp;]
+
+    <div id="light24" class="light tdlightpadded">
+      <div class="tdborderbottom tdcolor tdbig tdlightpadded tdcenter">Contigra: Graph Mining with Containment Constraints</div>
+      <div class="tdlightpadded para scrollable">
+	While graph mining systems employ efficient task-parallel strategies to quickly explore subgraphs of interest (or <i>matches</i>), they remain oblivious to <i>containment constraints</i> like maximality and minimality, resulting in expensive constraint checking on every explored match as well as redundant explorations that limit their scalability. 
+
+<br><br>
+
+In this paper, we develop task management strategies for efficient graph mining with containment constraints. We first model the impact of constraints in terms of <i>dependencies</i> across exploration tasks, and then exploit the dependencies to develop: (a) <i>task fusion</i> that merges correlated tasks to increase cache reuse; (b) <i>task promotion</i> that allows explorations to continue from available subgraphs and skip re-exploring subgraphs from scratch; (c) <i>task cancelations</i> that avoid unnecessary constraint checking and prioritizes faster constraint validations; and (d) <i>task skipping</i> that safely skips certain exploration and validation tasks. Experimental results show that our techniques scale to graph mining workloads with containment constraints, which traditionally could not be handled by existing state-of-the-art systems. 
+      </div>
+      </div>
+    </div>
+
+    </td>
+
+  </tr>
+
+    <tr>
+        <td class="para tdtopright" style="padding-right: 10px; border-right: .5px solid #a8a8a8;"><b>PPoPP '24</b></td>
+    <td class="para" style="padding-left: 10px;">
+        OsirisBFT: Say No to Task Replication for Scalable Byzantine Fault Tolerant Analytics<br>
+        Kasra Jamshidi and Keval Vora <br>
+	ACM SIGPLAN Symposium on Principles and Practice of Parallel Programming, <br>
+        Pages 94–108, Edinburgh, UK, March 2024. 
+
+      &nbsp;&nbsp;&nbsp;
+
+    [&nbsp;<a href="javascript:void(0)" onclick="lightbox_open('light23', 'fadder');">Abstract</a>&nbsp;]
+    [&nbsp;<a href="./contents/papers/osirisbft-ppopp24.pdf" target="_blank" title="">Paper</a>&nbsp;]
+<!--
+    [&nbsp;<a href="./contents/talks/Morphing-EuroSys23.pdf" target="_blank" title="">Presentation</a>&nbsp;]
+-->
+    <div id="light23" class="light tdlightpadded">
+      <div class="tdborderbottom tdcolor tdbig tdlightpadded tdcenter">OsirisBFT: Say No to Task Replication for Scalable Byzantine Fault Tolerant Analytics</div>
+      <div class="tdlightpadded para scrollable">
+
+We present a verification-based Byzantine Fault Tolerant processing system, called OsirisBFT, for distributed task-parallel applications. 
+OsirisBFT treats computation tasks differently from state update tasks, allowing the application to scale independently from number of expected failures. OsirisBFT captures application-specific verification semantics via generic <i>verification operators</i> and employs lightweight verification strategies with little coordination during graceful execution. Evaluation across multiple applications and workloads shows that OsirisBFT delivers high processing throughput and scalability compared to replicated processing. Importantly, the scalable nature of OsirisBFT enables it to reduce the performance gap compared to baseline with no fault tolerance by simply scaling out.
+
+      </div>
+      </div>
+    </div>
+
+    </td>
+
+  </tr>
+
+
+
+  <tr>
+        <td class="para tdtopright" style="padding-right: 10px; border-right: .5px solid #a8a8a8;"><b>EuroSys '23</b></td>
+    <td class="para" style="padding-left: 10px;">
+        Accelerating Graph Mining Systems with Subgraph Morphing <br>
+        Kasra Jamshidi, Guoqing Harry Xu, and Keval Vora <br>
+	European Conference on Computer Systems, <br>
+        Pages 162–181, Rome, Italy, May 2023. 
+
+      &nbsp;&nbsp;&nbsp;
+
+    [&nbsp;<a href="javascript:void(0)" onclick="lightbox_open('light22', 'fadder');">Abstract</a>&nbsp;]
+    [&nbsp;<a href="./contents/papers/morphing-eurosys23.pdf" target="_blank" title="">Paper</a>&nbsp;]
+    [&nbsp;<a href="./contents/talks/Morphing-EuroSys23.pdf" target="_blank" title="">Presentation</a>&nbsp;]
+
+    <div id="light22" class="light tdlightpadded">
+      <div class="tdborderbottom tdcolor tdbig tdlightpadded tdcenter">Accelerating Graph Mining Systems with Subgraph Morphing</div>
+      <div class="tdlightpadded para scrollable">
+	Graph mining applications analyze the structural properties of large graphs. These applications are computationally expensive because finding structural patterns requires checking subgraph isomorphism, which is NP-complete. 
+
+<br><br>
+
+This paper exploits the <i>sub-structural similarities</i> across different patterns by employing Subgraph Morphing to accurately infer the results for a given set of patterns from the results of a completely different set of patterns that are less expensive to compute. To enable Subgraph Morphing in practice, we develop efficient query transformation techniques as well as automatic result conversion strategies for different application scenarios. We have implemented Subgraph Morphing in four state-of-the-art graph mining and subgraph matching systems: Peregrine, AutoMine/GraphZero, GraphPi, and BigJoin; a thorough evaluation demonstrates that Subgraph Morphing improves the performance of these four systems by 34x, 10x, 18x, and 13x, respectively.
+      </div>
+      </div>
+    </div>
+
+    </td>
+
+  </tr>
+
+
+  <tr>
+	<td class="para tdtopright" style="padding-right: 10px; border-right: .5px solid #a8a8a8;"><b>GRADES-NDA '22</b></td>
+    <td class="para" style="padding-left: 10px;">
+	Anti-Vertex for Neighborhood Constraints in Subgraph Queries <br>
+	Kasra Jamshidi, Mugilan Mariappan, and Keval Vora <br>
+	Proceedings of the ACM SIGMOD Joint International Workshop on Graph Data Management Experiences & Systems (GRADES) and Network Data Analytics (NDA), <br>
+	Article No. 5, Pages 1-9, Philadelphia, Pennsylvania, June 2022.
+
+      &nbsp;&nbsp;&nbsp;
+   
+    [&nbsp;<a href="javascript:void(0)" onclick="lightbox_open('light21', 'fadder');">Abstract</a>&nbsp;]
+    [&nbsp;<a href="./contents/papers/antivertex-gradesnda22.pdf" target="_blank" title="">Paper</a>&nbsp;]
+    <!-- [&nbsp;<a href="" target="_blank" title="">Presentation</a>&nbsp;] -->
+
+    <div id="light21" class="light tdlightpadded">
+      <div class="tdborderbottom tdcolor tdbig tdlightpadded tdcenter">Anti-Vertex for Neighborhood Constraints in Subgraph Queries</div>
+      <div class="tdlightpadded para scrollable">
+	This paper focuses on subgraph queries where constraints are present in the neighborhood of the explored subgraphs. We describe <i>anti-vertex</i>, a declarative construct that indicates absence of a vertex, i.e., the resulting subgraph should not have a vertex in its specified neighborhood that matches the anti-vertex. We formalize the semantics of anti-vertex to benefit from automatic reasoning and optimization, and to enable standardized implementation across query languages and runtimes. The semantics are defined for various matching semantics that are commonly employed in subgraph querying (isomorphism, homomorphism, and no-repeated-edge matching) and for the widely adopted property graph model. We illustrate several examples where anti-vertices can be employed to help familiarize with the anti-vertex concept. We further showcase how anti-vertex support can be added in existing graph query languages by developing prototype extensions of Cypher language. Finally, we study how anti-vertices interact with the symmetry breaking technique in subgraph matching frameworks so that their meaning remains consistent with the expected outcome of constrained neighborhoods to connected vertices.
+      </div>
+      </div>
+    </div>
+
+    </td>
+
+  </tr>
+
+
+
+
+  <tr>
+	<td class="para tdtopright" style="padding-right: 10px; border-right: .5px solid #a8a8a8;"><b>ICFP '21</b></td>
+    <td class="para" style="padding-left: 10px;">
+      Grafs: Declarative Graph Analytics <br>
+      Farzin Houshmand, Mohsen Lesani, and Keval Vora <br>
+      Proceedings of the ACM on Programming Languages, <br>
+      Volume 5, Issue ICFP, Article 83, Pages 83:1–83:32, Online, August 2021.
+
+      &nbsp;&nbsp;&nbsp;
+   
+    [&nbsp;<a href="javascript:void(0)" onclick="lightbox_open('light20', 'fadder');">Abstract</a>&nbsp;]
+    [&nbsp;<a href="./contents/papers/grafs-icfp21.pdf" target="_blank" title="">Paper</a>&nbsp;]
+    <!-- [&nbsp;<a href="" target="_blank" title="">Presentation</a>&nbsp;] -->
+
+    <div id="light20" class="light tdlightpadded">
+      <div class="tdborderbottom tdcolor tdbig tdlightpadded tdcenter">Grafs: Declarative Graph Analytics</div>
+      <div class="tdlightpadded para scrollable">
+	Graph analytics elicits insights from large graphs to inform critical decisions for business, safety and security. Several large-scale graph processing frameworks feature efficient runtime systems; however, they often provide programming models that are low-level and subtly different from each other. Therefore, end users can find implementation and specially optimization of graph analytics error-prone and time-consuming. This paper regards the abstract interface of the graph processing frameworks as the instruction set for graph analytics, and presents Grafs, a high-level declarative specification language for graph analytics and a synthesizer that automatically generates efficient code for five high-performance graph processing frameworks. It features novel semantics-preserving fusion transformations that optimize the specifications and reduce them to three primitives: reduction over paths, mapping over vertices and reduction over vertices. Reductions over paths are commonly calculated based on push or pull models that iteratively apply kernel functions at the vertices. This paper presents conditions, parametric in terms of the kernel functions, for the correctness and termination of the iterative models, and uses these conditions as specifications to automatically synthesize the kernel functions. Experimental results show that the generated code matches or outperforms handwritten code, and that fusion accelerates execution.
+      </div>
+      </div>
+    </div>
+
+    </td>
+
+  </tr>
+
+
+
+
+  <tr>
+	<td class="para tdtopright" style="padding-right: 10px; border-right: .5px solid #a8a8a8;"><b>OSDI '21</b></td>
+    <td class="para" style="padding-left: 10px;">
+      Dorylus: Affordable, Scalable, and Accurate GNN Training over Billion-Edge Graphs <br>
+      John Thorpe, Yifan Qiao, Jonathan Eyolfson, Shen Teng, Guanzhou Hu, Zhihao Jia, Jinliang Wei, Keval Vora, Ravi Netravali, Miryung Kim, and Guoqing Harry Xu <br>
+      USENIX Symposium on Operating Systems Design and Implementation, <br>
+      Pages 495-514, Online, July 2021.
+
+      &nbsp;&nbsp;&nbsp;
+   
+    [&nbsp;<a href="javascript:void(0)" onclick="lightbox_open('light19', 'fadder');">Abstract</a>&nbsp;]
+    [&nbsp;<a href="https://www.usenix.org/system/files/osdi21-thorpe.pdf" target="_blank" title="">Paper</a>&nbsp;]
+    [&nbsp;<a href="https://www.usenix.org/system/files/osdi21_slides_thorpe.pdf" target="_blank" title="">Presentation</a>&nbsp;]
+
+    <div id="light19" class="light tdlightpadded">
+      <div class="tdborderbottom tdcolor tdbig tdlightpadded tdcenter">Dorylus: Affordable, Scalable, and Accurate GNN Training over Billion-Edge Graphs</div>
+      <div class="tdlightpadded para scrollable">
+      A graph neural network (GNN) enables deep learning on structured graph data. There are two major GNN training obstacles: 1) it relies on high-end servers with many GPUs which are expensive to purchase and maintain, and 2) limited memory on GPUs cannot scale to today’s billion-edge graphs. This paper presents Dorylus: a distributed system for training GNNs. Uniquely, Dorylus can take advantage of serverless computing to increase scalability at a low cost.
+  <br><br>
+The key insight guiding our design is computation separation. Computation separation makes it possible to construct a deep, bounded-asynchronous pipeline where graph and tensor parallel tasks can fully overlap, effectively hiding the network latency incurred by Lambdas. With the help of thousands of Lambda threads, Dorylus scales GNN training to billion-edge graphs. Currently, for large graphs, CPU servers offer the best performance per dollar over GPU servers. Just using Lambdas on top of Dorylus offers up to 2.75x more performance-per-dollar than CPU-only servers. Concretely, Dorylus is 1.22x faster and 4.83x cheaper than GPU servers for massive sparse graphs. Dorylus is up to 3.8x faster and 10.7x cheaper compared to existing sampling-based systems.
+      </div>
+      </div>
+    </div>
+
+    </td>
+
+  </tr>
+
+  <tr>
+	<td class="para tdtopright" style="padding-right: 10px; border-right: .5px solid #a8a8a8;"><b>USENIX<br>ATC '21</b></td>
+    <td class="para" style="padding-left: 10px;">
+      Controlling Memory Footprint of Stateful Streaming Graph Processing<br>
+      Pourya Vaziri and Keval Vora <br>
+      USENIX Annual Technical Conference, <br>
+      Pages 269-283, Online, July 2021.
+
+      &nbsp;&nbsp;&nbsp;
+    
+    [&nbsp;<a href="javascript:void(0)" onclick="lightbox_open('light18', 'fadder');">Abstract</a>&nbsp;]
+    [&nbsp;<a href="https://www.usenix.org/system/files/atc21-vaziri.pdf" target="_blank" title="">Paper</a>&nbsp;]
+    [&nbsp;<a href="https://www.youtube.com/watch?v=r5rSJJvZr28" target="_blank" title="">Video</a>&nbsp;]
+    [&nbsp;<a href="https://www.usenix.org/system/files/atc21_slides_vaziri.pdf" target="_blank" title="">Presentation</a>&nbsp;]
+    
+    <div id="light18" class="light tdlightpadded">
+      <div class="tdborderbottom tdcolor tdbig tdlightpadded tdcenter">Controlling Memory Footprint of Stateful Streaming Graph Processing</div>
+      <div class="tdlightpadded para scrollable">
+      With growing interest in efficiently analyzing dynamic graphs, streaming graph processing systems rely on stateful iterative models where they track the intermediate state as execution progresses in order to incrementally adjust the results upon graph mutation. We observe that the intermediate state tracked by these stateful iterative models significantly increases the memory footprint of these systems, which limits their scalability on large graphs. 
+      <br><br>
+      In this paper, we develop memory-efficient stateful iterative models that demand much less memory capacity to efficiently process streaming graphs and deliver the same results as provided by existing stateful iterative models. First, we propose a <b>Selective Stateful Iterative Model</b> where the memory footprint is controlled by selecting a small portion of the intermediate state to be maintained throughout execution. Then, we propose a <b>Minimal Stateful Iterative Model</b> that further reduces the memory footprint by exploiting key properties of graph algorithms. We develop incremental processing strategies for both of our models in order to correctly compute the effects of graph mutations on the final results even when intermediate states are not available. Evaluation shows our memory-efficient models are effective in limiting the memory footprint while still retaining most of the performance benefits of traditional stateful iterative models, hence being able to scale on larger graphs that could not be handled by the traditional models.
+      </div>
+      </div>
+    </div>
+
+    </td>
+
+  </tr>
+
+
+  <tr>
+	<td class="para tdtopright" style="padding-right: 10px; border-right: .5px solid #a8a8a8;"><b>SIGOPS<br>OSR '21</b></td>
+    <td class="para" style="padding-left: 10px;">
+      A Deeper Dive into Pattern-Aware Subgraph Exploration with Peregrine<br>
+      Kasra Jamshidi and Keval Vora <br>
+      ACM SIGOPS Operating Systems Review, <br>
+      Volume 55, Issue 1, Pages 1-10, July 2021.
+
+      &nbsp;&nbsp;&nbsp;
+    
+    [&nbsp;<a href="javascript:void(0)" onclick="lightbox_open('light17', 'fadder');">Abstract</a>&nbsp;]
+    [&nbsp;<a href="./contents/papers/peregrine-osr21.pdf" target="_blank" title="">Paper</a>&nbsp;]
+
+    <div id="light17" class="light tdlightpadded">
+      <div class="tdborderbottom tdcolor tdbig tdlightpadded tdcenter">A Deeper Dive into Pattern-Aware Subgraph Exploration with Peregrine</div>
+      <div class="tdlightpadded para scrollable">
+      Graph mining workloads aim to extract structural properties of a graph by exploring its subgraph structures. Peregrine is a general-purpose graph mining system that provides a generic runtime to efficiently explore subgraph structures of interest and perform various graph mining analyses. It takes a 'pattern-aware' approach by incorporating a pattern-based programming model along with efficient pattern matching strategies. The programming model enables easier expression of complex graph mining use cases and enables Peregrine to extract the semantics of patterns. By analyzing the patterns, Peregrine generates efficient exploration plans which it uses to guide its subgraph exploration.
+      <br><br>
+In this paper, we present an in-depth view of the patternanalysis techniques powering the matching engine of Peregrine. Beyond the theoretical foundations from prior research, we expose opportunities based on how the exploration plans are evaluated, and develop key techniques for computation reuse, enumeration depth reduction, and branch elimination. Our experiments show the importance of patternawareness for scalable and performant graph mining where the presented new techniques speed up the performance by up to two orders of magnitude on top of the benefits achieved from the prior theoretical foundations that generate the initial exploration plans.
+      </div>
+      </div>
+    </div>
+
+
+    </td>
+
+  </tr>
+
+
+  <tr>
+	<td class="para tdtopright" style="padding-right: 10px; border-right: .5px solid #a8a8a8;"><b>EuroSys '21</b></td>
+    <td class="para" style="padding-left: 10px;">
+      DZiG: Sparsity-Aware Incremental Processing of Streaming Graphs <br>
+      Mugilan Mariappan, Joanna Che, and Keval Vora <br>
+      European Conference on Computer Systems, <br>
+      Pages 83–98, Online, United Kingdom, April 2021.     
+
+      &nbsp;&nbsp;&nbsp;
+    
+    [&nbsp;<a href="javascript:void(0)" onclick="lightbox_open('light16', 'fadder');">Abstract</a>&nbsp;]
+    [&nbsp;<a href="./contents/papers/dzig-eurosys21.pdf" target="_blank" title="">Paper</a>&nbsp;]
+    [&nbsp;<a href="https://www.youtube.com/watch?v=PzeE2ModlnA&list=PL3exzorTKOw_OKPHfll1u4_r5SeE7h3Ez" target="_blank" title="">Video</a>&nbsp;]
+    [&nbsp;<a href="./contents/talks/DZiG-EuroSys21.pdf" target="_blank" title="">Presentation</a>&nbsp;]
+    
+    <div id="light16" class="light tdlightpadded">
+      <div class="tdborderbottom tdcolor tdbig tdlightpadded tdcenter">DZiG: Sparsity-Aware Incremental Processing of Streaming Graphs</div>
+      <div class="tdlightpadded para scrollable">
+         State-of-the-art streaming graph processing systems that provide Bulk Synchronous Parallel (BSP) guarantees remain oblivious to the computation sparsity present in iterative graph algorithms, which severely limits their performance. In this paper we propose DZiG, a high-performance streaming graph processing system that retains efficiency in presence of sparse computations while still guaranteeing BSP semantics. At the heart of DZiG is: (1) a sparsity-aware incremental processing technique that expresses computations in a recursive manner to be able to safely identify and prune updates (hence retaining sparsity); (2) a simple change-driven programming model that naturally exposes sparsity in iterative computations; and, (3) an adaptive processing model that automatically changes the incremental computation strategy to limit its overheads when computations become very sparse. DZiG outperforms state-of-the-art streaming graph processing systems, and pushes the boundary of dependency-driven processing for streaming graphs to over 10 million simultaneous mutations, which is orders of magnitude higher compared to the state-of-the-art systems.
+      </div>
+      </div>
+    </div>
+
+    </td>
+
+  </tr>
+
+
+  <tr>
+	<td class="para tdtopright" style="padding-right: 10px; border-right: .5px solid #a8a8a8;"><b>EuroSys '20</b></td>
+    <td class="para" style="padding-left: 10px;">
+      Peregrine: A Pattern-Aware Graph Mining System <br>
+      Kasra Jamshidi, Rakesh Mahadasa, and Keval Vora <br>
+      European Conference on Computer Systems, <br>
+      Pages 13:1-13:16, Heraklion, Greece, April 2020.     
+
+      &nbsp;&nbsp;&nbsp;
+    
+    [&nbsp;<a href="javascript:void(0)" onclick="lightbox_open('light15', 'fadder');">Abstract</a>&nbsp;]
+    <!-- [&nbsp;<a href="http://dl.acm.org/authorize?N24962" target="_blank" title="">Paper</a>&nbsp;] -->
+    [&nbsp;<a href="./contents/papers/peregrine-eurosys20.pdf" target="_blank" title="">Paper</a>&nbsp;]
+    [&nbsp;<a href="https://arxiv.org/pdf/2004.02369.pdf" target="_blank" title="">Long Version</a>&nbsp;]
+    [&nbsp;<a href="https://www.youtube.com/watch?v=o3BaYgeR0nQ" target="_blank" title="">Video</a>&nbsp;]
+    [&nbsp;<a href="./contents/talks/Peregrine-EuroSys20.pdf" target="_blank" title="">Presentation</a>&nbsp;]
+    <!-- [&nbsp;<a href="./contents/talks/KickStarter-ASPLOS17.pdf" target="_blank" title="">Presentation</a>&nbsp;] -->
+    <br>
+    <a href="https://github.com/pdclab/peregrine" target="_blank" title=""><table><tr><td valign="bottom"><img src="./contents/peregrine_logo.png" alt="Peregrine" class="galleryImageBorder wsite-image" height="19" style="vertical-align: middle;"></td><td valign="top">on GitHub</td></tr></table></a>
+
+    <div id="light15" class="light tdlightpadded">
+      <div class="tdborderbottom tdcolor tdbig tdlightpadded tdcenter">Peregrine: A Pattern-Aware Graph Mining System</div>
+      <div class="tdlightpadded para scrollable">
+      Graph mining workloads aim to extract structural properties of a graph by exploring its subgraph structures. General purpose graph mining systems provide a generic runtime to explore subgraph structures of interest with the help of user-defined functions that guide the overall exploration process. However, the state-of-the-art graph mining systems remain largely oblivious to the shape (or pattern) of the subgraphs that they mine. This causes them to: (a) explore unnecessary subgraphs; (b) perform expensive computations on the explored subgraphs; and, (c) hold intermediate partial subgraphs in memory; all of which affect their overall performance. Furthermore, their programming models are often tied to their underlying exploration strategies, which makes it difficult for domain users to express complex mining tasks.
+
+<br><br>
+
+In this paper, we develop Peregrine, a pattern-aware graph mining system that directly explores the subgraphs of interest while avoiding exploration of unnecessary subgraphs, and simultaneously bypassing expensive computations throughout the mining process. We design a pattern-based programming model that treats <i>graph patterns</i> as first class constructs and enables Peregrine to extract the semantics of patterns, which it uses to guide its exploration. Our evaluation shows that Peregrine outperforms state-of-the-art distributed and single machine graph mining systems, and scales to complex mining tasks on larger graphs, while retaining simplicity and expressivity with its "pattern-first" programming approach.
+      </div>
+    </div>
+
+    </td>
+
+  </tr>
+
+ <tr>
+  <td class="para tdtopright" style="padding-right: 10px; border-right: .5px solid #a8a8a8;"><b>OOPSLA '19</b></td>
+    
+  <td class="para" style="padding-left: 10px;">
+      DProf: Distributed Profiler with Strong Guarantees <br>
+      Zachary Benavides, Keval Vora, and Rajiv Gupta <br>
+      Proceedings of the ACM on Programming Languages, <br>
+      Volume 3, Issue OOPSLA, Article 156, Pages 156:1–156:24, Athens, Greece, October 2019.
+
+      &nbsp;&nbsp;&nbsp;
+    
+    [&nbsp;<a href="javascript:void(0)" onclick="lightbox_open('light14', 'fadder');">Abstract</a>&nbsp;]
+    [&nbsp;<a href="./contents/papers/dprof-oopsla19.pdf" target="_blank" title="">Paper</a>&nbsp;]
+
+    <div id="light14" class="light tdlightpadded">
+      <div class="tdborderbottom tdcolor tdbig tdlightpadded tdcenter">DProf: Distributed Profiler with Strong Guarantees</div>
+      <div class="tdlightpadded para scrollable">
+Performance analysis of a distributed system is typically achieved by collecting profiles whose underlying events are timestamped with unsynchronized clocks of multiple machines in the system. To allow comparison of timestamps taken at different machines, several timestamp synchronization algorithms have been developed. However, the inaccuracies associated with these algorithms can lead to inaccuracies in the final results of performance analysis. To address this problem, in this paper, we develop a system for constructing distributed performance profiles called <b>DProf</b>. At the core of DProf is a new timestamp synchronization algorithm, <b>FreeZer</b>, that tightly bounds the inaccuracy in a converted timestamp to a time interval. This not only allows timestamps from different machines to be compared, it also enables maintaining strong guarantees throughout the comparison which can be carefully transformed into guarantees for analysis results. 
+<br><br>
+To demonstrate the utility of DProf, we use it to implement dCSP and dCOZ that are accuracy bounded distributed versions of Context Sensitive Profiles and Causal Profiles developed for shared memory systems.  While dCSP enables user to ascertain existence  of a performance bottleneck, dCOZ estimates the expected performance benefit from eliminating that bottleneck. Experiments with three distributed applications on a cluster of heterogeneous machines validate that inferences via dCSP and dCOZ are highly accurate. Moreover, if FreeZer is replaced by two existing timestamp algorithms (linear regression & convex hull), the inferences provided by dCSP and dCOZ are severely degraded.
+      </div>
+    </div>
+
+    </td>
+
+  </tr>
+
+  <tr>
+	<td class="para tdtopright" style="padding-right: 10px; border-right: .5px solid #a8a8a8;"><b>ASPLOS '19</b></td>
+    <td class="para" style="padding-left: 10px;">
+      PnP: Pruning and Prediction for Point-To-Point Iterative Graph Analytics <br>
+      Chengshuo Xu, Keval Vora, and Rajiv Gupta <br>
+      ACM 24th International Conference on Architectural Support for Programming Languages and Operating Systems, <br>
+      Pages 587-600, Providence, Rhode Island, April 2019.
+
+      &nbsp;&nbsp;&nbsp;
+    
+    [&nbsp;<a href="javascript:void(0)" onclick="lightbox_open('light11', 'fadder');">Abstract</a>&nbsp;]
+    <!-- [&nbsp;<a href="http://dl.acm.org/authorize?N24962" target="_blank" title="">Paper</a>&nbsp;] -->
+    [&nbsp;<a href="./contents/papers/pnp-asplos19.pdf" target="_blank" title="">Paper</a>&nbsp;]
+    <!-- [&nbsp;<a href="./contents/talks/KickStarter-ASPLOS17.pdf" target="_blank" title="">Presentation</a>&nbsp;] -->
+
+    <div id="light11" class="light tdlightpadded">
+      <div class="tdborderbottom tdcolor tdbig tdlightpadded tdcenter">PnP: Pruning and Prediction for Point-To-Point Iterative Graph Analytics</div>
+      <div class="tdlightpadded para scrollable">
+Frequently used parallel iterative graph analytics algorithms are computationally expensive. However, researchers have observed that applications often require <i>point-to-point</i> versions of these analytics algorithms that are less demanding. In this paper we introduce the <b>PnP</b> parallel framework for iterative graph analytics that processes a stream of point-to-point queries with each involving a single source and destination vertex pair.  The efficiency of our framework is derived from the following two novel features: <b>online Pruning</b> of graph exploration that eliminates propagation from vertices that are determined to not contribute to a query's final solution;  and <b>dynamic direction Prediction</b> for solving the query in either forward (from source) or backward (from destination) direction as their costs can differ greatly. <b>PnP</b> employs a two-phase algorithm where, Phase 1 briefly traverses the graph in both directions to predict the faster direction and enable pruning; then Phase 2 completes query evaluation by running the algorithm for the chosen direction till it converges. Our experiments show that <b>PnP</b> responds to queries rapidly because of accurate direction selection and effective pruning that often offsets the runtime overhead of direction prediction. <b>PnP</b> substantially outperforms Quegel, the only other point-to-point query evaluation framework. Our experiments on multiple benchmarks and graphs show that <b>PnP</b> on a single machine is  8.2x to 3116x faster than Quegel on 4 machines.
+      </div>
+    </div>
+
+    </td>
+
+  </tr>
+
+
+
+<tr>
+  <td class="para tdtopright" style="padding-right: 10px; border-right: .5px solid #a8a8a8;"><b>EuroSys '19</b></td>
+    
+  <td class="para" style="padding-left: 10px;">
+      GraphBolt: Dependency-Driven Synchronous Processing of Streaming Graphs <br>
+      Mugilan Mariappan and Keval Vora <br>
+      European Conference on Computer Systems, <br>
+      Pages 25:1-25:16, Dresden, Germany, March 2019.
+
+      &nbsp;&nbsp;&nbsp;
+    
+    [&nbsp;<a href="javascript:void(0)" onclick="lightbox_open('light12', 'fadder');">Abstract</a>&nbsp;]
+    [&nbsp;<a href="./contents/papers/graphbolt-eurosys19.pdf" target="_blank" title="">Paper</a>&nbsp;]
+    [&nbsp;<a href="https://www.youtube.com/watch?v=YfEVfyhxG9M" target="_blank" title="">Video</a>&nbsp;]
+    [&nbsp;<a href="./contents/talks/GraphBolt-EuroSys19.pdf" target="_blank" title="">Presentation</a>&nbsp;]
+    <br>
+    <a href="https://github.com/pdclab/graphbolt" target="_blank" title=""><table><tr><td valign="bottom"><img src="./contents/graphbolt_logo.png" alt="GraphBolt" class="galleryImageBorder wsite-image" height="25"></td><td valign="top">on GitHub</td></tr></table></a>
+
+    <div id="light12" class="light tdlightpadded">
+      <div class="tdborderbottom tdcolor tdbig tdlightpadded tdcenter">GraphBolt: Dependency-Driven Synchronous Processing of Streaming Graphs</div>
+      <div class="tdlightpadded para scrollable">
+Efficient streaming graph processing systems leverage incremental processing by updating computed results to reflect the change in graph structure for the latest graph snapshot. Although certain monotonic path-based algorithms produce correct results by refining intermediate values via numerical comparisons, directly reusing values that were computed before mutation does not work correctly for algorithms that require BSP semantics. Since structural mutations in streaming graphs render the intermediate results unusable, exploiting incremental computation while simultaneously providing synchronous processing guarantees is challenging.
+<br><br>
+In this paper we develop GraphBolt which incrementally processes streaming graphs while guaranteeing BSP semantics. GraphBolt incorporates dependency-driven incremental processing where it first tracks dependencies to capture how intermediate values get computed, and then uses this information to incrementally propagate the impact of change across intermediate values. To support wide variety of graph-based analytics, GraphBolt provides a generalized incremental programming model that enables development of incremental versions of complex aggregations. Our evaluation shows that GraphBolt's incremental processing eliminates redundant computations and efficiently processes streaming graphs with varying mutation rates, starting from just a single edge mutation all the way up to 1 million edge mutations at a time. Furthermore, being specialized for graph computations, GraphBolt extracts high performance compared to Differential Dataflow.
+      </div>
+    </div>
+
+    </td>
+
+  </tr>
+
+  <tr>
+
+  <td class="para tdtopright" style="padding-right: 10px; border-right: .5px solid #a8a8a8;"><b>USENIX<br>ATC '19</b></td>
+
+  <td class="para" style="padding-left: 10px;">
+      Lumos: Dependency-Driven Disk-based Graph Processing <br>
+      Keval Vora <br>
+      USENIX Annual Technical Conference, <br>
+      Pages 429-442, Renton, Washington, July 2019. 
+
+      &nbsp;&nbsp;&nbsp;
+
+    [&nbsp;<a href="javascript:void(0)" onclick="lightbox_open('light13', 'fadder');">Abstract</a>&nbsp;]
+    [&nbsp;<a href="https://www.usenix.org/system/files/atc19-vora.pdf" target="_blank" title="">Paper</a>&nbsp;]
+    [&nbsp;<a href="https://www.youtube.com/watch?v=1tuAl7l-FBM" target="_blank" title="">Video</a>&nbsp;]
+    [&nbsp;<a href="https://www.usenix.org/sites/default/files/conference/protected-files/atc19_slides_vora.pdf" target="_blank" title="">Presentation</a>&nbsp;]
+    <br>
+    <a href="https://github.com/pdclab/lumos" target="_blank" title=""><table><tr><td valign="bottom"><img src="./contents/lumos_small_logo.png" alt="Lumos" class="galleryImageBorder wsite-image" height="22"></td><td valign="center">on GitHub</td></tr></table></a>
+
+      <div id="light13" class="light tdlightpadded">
+      <div class="tdborderbottom tdcolor tdbig tdlightpadded tdcenter">Lumos: Dependency-Driven Disk-based Graph Processing</div>
+      <div class="tdlightpadded para scrollable">
+Out-of-core graph processing systems are well-optimized to maintain sequential locality on disk and minimize the amount of disk I/O per iteration. Even though the sparsity in real-world graphs provides opportunities for out-of-order execution, these systems often process graphs iteration-by-iteration, hence providing Bulk Synchronous Parallel (synchronous for short) mode of processing which is also a preferred choice for easier programmability. Since out-of-core setting limits the view of entire graph and constrains the processing order to maintain disk locality, exploiting out-of-order execution while simultaneously providing synchronous processing guarantees is challenging. In this paper we develop a generic dependency-driven out-of-core graph processing technique, called Lumos, that performs out-of-order execution to proactively propagate values across iterations while simultaneously providing synchronous processing guarantees. Our cross-iteration value propagation technique identifies future dependencies that can be safely satisfied, and actively computes values across those dependencies without sacrificing disk locality. This eliminates the need to load the corresponding portions of graph in future iterations, hence reducing disk I/O and accelerating the overall processing. 
+      </div>
+    </div>
+
+  </td>
+
+  </tr>
+
+    <tr>
+    <td class="para tdtopright" style="padding-right: 10px; border-right: .5px solid #a8a8a8;"><b>ISMM '18</b></td>
+    <!--<td width="1%" class="tdspaced para" style="vertical-align: text-top; ">6.</td>-->
+    <td class="para" style="padding-left: 10px;">
+    OMR: Out-of-Core MapReduce for Large Data Sets <br>
+    Gurneet Kaur, Keval Vora, Sai Charan Koduru, and Rajiv Gupta <br>
+    International Symposium on Memory Management, <br>
+    Pages 71-83, Philadelphia, Pennsylvania, June 2018.
+    &nbsp;&nbsp;&nbsp;   
+ 
+    [&nbsp;<a href="javascript:void(0)" onclick="lightbox_open('light005', 'fadder');">Abstract</a>&nbsp;]
+    [&nbsp;<a href="https://dl.acm.org/citation.cfm?doid=3210563.3210568" target="_blank" title="">Paper</a>&nbsp;]
+
+    <div id="light005" class="light tdlightpadded">
+      <div class="tdborderbottom tdcolor tdbig tdlightpadded tdcenter">OMR: Out-of-Core MapReduce for Large Data Sets</div>
+      <div class="tdlightpadded para scrollable">
+      While single machine MapReduce systems can squeeze out maximum performance from available multi-cores, they are often limited by the size of main memory and can thus only process small datasets. Our experience shows that the state-of-the-art single-machine in-memory MapReduce system Metis frequently experiences out-of-memory crashes. Even though today's computers are equipped with efficient secondary storage devices, the frameworks do not utilize these devices mainly because disk access latencies are much higher than those for main memory. Therefore, the single-machine setup of the Hadoop system performs much slower when it is presented with the datasets which are larger than the main memory. Moreover, such frameworks also require tuning a lot of parameters which puts an added burden on the programmer. In this paper we present OMR, an Out-of-core MapReduce system that not only successfully handles datasets that are far larger than the size of main memory, it also guarantees linear scaling with the growing data sizes. OMR actively minimizes the amount of data to be read/written to/from disk via on-the-fly aggregation and it uses block sequential disk read/write operations whenever disk accesses become necessary to avoid running out of memory. We theoretically prove OMR's linear scalability and empirically demonstrate it by processing datasets that are up to 5x larger than main memory. Our experiments show that in comparison to the standalone single-machine setup of the Hadoop system, OMR delivers far higher performance. Also in contrast to Metis, OMR avoids out-of-memory crashes for large datasets as well as delivers higher performance when datasets are small enough to fit in main memory.
+      </div>
+    </div>
+
+    </td>
+  </tr>
+
+    <tr>
+    <td class="para tdtopright" style="padding-right: 10px; border-right: .5px solid #a8a8a8;"><b>IJPP '18</b></td>
+    <!--<td width="1%" class="tdspaced para" style="vertical-align: text-top; ">6.</td>-->
+    <td class="para" style="padding-left: 10px;">
+    Software Speculation on Caching DSMs <br>
+    Sai Charan Koduru, Keval Vora, and Rajiv Gupta <br>
+    International Journal of Parallel Programming, <br>
+    Volume 46, Issue 2, Pages 313-332, April 2018.
+    &nbsp;&nbsp;&nbsp;   
+ 
+    [&nbsp;<a href="javascript:void(0)" onclick="lightbox_open('light05', 'fadder');">Abstract</a>&nbsp;]
+    [&nbsp;<a href="https://doi.org/10.1007/s10766-017-0499-9" target="_blank" title="">Paper</a>&nbsp;]
+
+    <div id="light05" class="light tdlightpadded">
+      <div class="tdborderbottom tdcolor tdbig tdlightpadded tdcenter">Software Speculation on Caching DSMs</div>
+      <div class="tdlightpadded para scrollable">
+      Clusters with caching DSMs deliver programmability and performance by supporting shared-memory programming model and tolerating communication latency of remote fetches via caching. The input of a data parallel program is partitioned across machines in the cluster while the DSM transparently fetches and caches remote data as needed by the application. Irregular applications are challenging to parallelize because the input related data dependences that manifest at runtime require the use of speculation for efficiently exploiting parallelism. By speculating that there are no cross iteration dependences, multiple iterations of a data parallel loop are executed in parallel using locally cached copies of data; the absence of dependences is validated before committing the speculatively computed results. In this paper we show that in irregular data-parallel applications, while caching helps tolerate long communication latencies, using a value read from the cache in a computation can lead to misspeculation, and thus aggressive caching can degrade performance due to increased misspeculation rate. To limit misspeculation rate we present optimizations for distributed speculation on caching based DSMs that decrease the cost of misspeculation check and speed up the re-execution of misspeculated recomputations. These optimizations give speedups of 2.24x for graph coloring, 1.71x for connected components, 1.88x for community detection, 1.32x for shortest path, and 1.74x for pagerank over baseline parallel executions.
+      </div>
+    </div>
+
+    </td>
+  </tr>
+
+    <tr>
+    <td class="para tdtopright" style="padding-right: 10px; border-right: .5px solid #a8a8a8;"><b>IA<sup>3</sup> '17</b></td>
+    <td class="para" style="padding-left: 10px;">
+      Enabling Work-Efficiency for High Performance Vertex-Centric Graph Analytics on GPUs <br>
+      Farzad Khorasani, Keval Vora, Rajiv Gupta, and Laxmi N. Bhuyan <br>
+      Seventh Workshop on Irregular Applications: Architectures and Algorithms, <br>
+      Article No. 11, 4 pages, Denver, Colorado, November 2017.
+
+      &nbsp;&nbsp;&nbsp;
+    
+    [&nbsp;<a href="javascript:void(0)" onclick="lightbox_open('light10a', 'fadder');">Abstract</a>&nbsp;]
+    <!-- [&nbsp;<a href="http://dl.acm.org/authorize?N24962" target="_blank" title="">Paper</a>&nbsp;] -->
+    [&nbsp;<a href="https://dl.acm.org/citation.cfm?id=3149762" target="_blank" title="">Paper</a>&nbsp;]
+    <!--[&nbsp;<a href="./contents/talks/KickStarter-ASPLOS17.pdf" target="_blank" title="">Presentation</a>&nbsp;]-->
+
+    <div id="light10a" class="light tdlightpadded">
+      <div class="tdborderbottom tdcolor tdbig tdlightpadded tdcenter">Enabling Work-Efficiency for High Performance Vertex-Centric Graph Analytics on GPUs</div>
+      <div class="tdlightpadded para scrollable">
+Massive parallel processing power of GPUs has attracted researchers to develop iterative vertex-centric graph processing frameworks for GPUs. Enabling work-efficiency in these solutions, however, is not straightforward and comes at the cost of SIMD-inefficiency and load imbalance. This paper offers techniques that overcome these challenges when processing the graph on a GPU. For a SIMD-efficient kernel operation involving gathering of neighbors and performing reduction on them, we employ an effective task expansion strategy that avoids intra-warp thread underutilization. As recording vertex activeness requires additional data structures, to attenuate the graph storage overhead on limited GPU DRAM, we introduce vertex grouping as a technique that enables trade-off between memory consumption and the work efficiency in our solution. Our experiments show that these techniques provide up to 5.46x over the recently proposed WS-VR framework over multiple algorithms and inputs.
+
+
+      </div>
+    </div>
+
+    </td>
+  </tr>
+
+  <tr>
+    <td class="para tdtopright" style="padding-right: 10px; border-right: .5px solid #a8a8a8;"><b>ASPLOS '17</b></td>
+    <td class="para" style="padding-left: 10px;">
+      KickStarter: Fast and Accurate Computations on Streaming Graphs via Trimmed Approximations <br>
+      Keval Vora, Rajiv Gupta, and Guoqing Xu <br>
+      ACM 22nd International Conference on Architectural Support for Programming Languages and Operating Systems, <br>
+      Pages 237-251, Xi'an, China, April 2017.
+
+      &nbsp;&nbsp;&nbsp;
+    
+    [&nbsp;<a href="javascript:void(0)" onclick="lightbox_open('light10', 'fadder');">Abstract</a>&nbsp;]
+    <!-- [&nbsp;<a href="http://dl.acm.org/authorize?N24962" target="_blank" title="">Paper</a>&nbsp;] -->
+    [&nbsp;<a href="./contents/papers/kickstarter-asplos17.pdf" target="_blank" title="">Paper</a>&nbsp;]
+    [&nbsp;<a href="./contents/talks/KickStarter-ASPLOS17.pdf" target="_blank" title="">Presentation</a>&nbsp;]
+
+    <div id="light10" class="light tdlightpadded">
+      <div class="tdborderbottom tdcolor tdbig tdlightpadded tdcenter">KickStarter: Fast and Accurate Computations on Streaming Graphs via Trimmed Approximations</div>
+      <div class="tdlightpadded para scrollable">
+Continuous processing of a streaming graph iteratively maintains an approximate result of the computation on a recent version of the graph. Upon a user query, the accurate result on the current graph can be quickly computed by feeding the approximate results to the iterative computation - a form of incremental computation that corrects the (small amount of) error in the approximate result. Despite the effectiveness of this approach in processing growing graphs, it is not generally applicable when edge deletions are present - existing approximations can lead to either incorrect results (e.g., for monotonic algorithms the computation terminates at an incorrect minima/maxima) or poor performance (e.g., with approximations, convergence takes longer than performing the computation from scratch).
+
+<br><br>
+
+In this paper we present KickStarter, that, for a general class of monotonic graph algorithms, is able to trim the approximations to a subset of vertex values whose use preserves correctness of results and yet allows a majority of existing approximations to be directly used for efficiency. Our experiments with four streaming algorithms on five real-world graphs demonstrate that trimming not only produces correct results but also accelerates these algorithms by 8.5-23.7x.
+      </div>
+    </div>
+
+    </td>
+  </tr>
+
+  <tr>
+    <td class="para tdtopright" style="padding-right: 10px; border-right: .5px solid #a8a8a8;"><b>ASPLOS '17</b></td>
+    <td class="para" style="padding-left: 10px;">
+      CoRAL: Confined Recovery in Distributed Asynchronous Graph Processing <br>
+      Keval Vora, Chen Tian, Rajiv Gupta, and Ziang Hu <br>
+      ACM 22nd International Conference on Architectural Support for Programming Languages and Operating Systems, <br>
+      Pages 223-236, Xi'an, China, April 2017.      
+
+      &nbsp;&nbsp;&nbsp;
+    
+    [&nbsp;<a href="javascript:void(0)" onclick="lightbox_open('light9', 'fadder');">Abstract</a>&nbsp;]
+    <!-- [&nbsp;<a href="http://dl.acm.org/authorize?N24963" target="_blank" title="">Paper</a>&nbsp;] -->
+    [&nbsp;<a href="./contents/papers/coral-asplos17.pdf" target="_blank" title="">Paper</a>&nbsp;]
+    [&nbsp;<a href="./contents/talks/CoRAL-ASPLOS17.pdf" target="_blank" title="">Presentation</a>&nbsp;]
+
+    <div id="light9" class="light tdlightpadded">
+      <div class="tdborderbottom tdcolor tdbig tdlightpadded tdcenter">CoRAL: Confined Recovery in Distributed Asynchronous Graph Processing</div>
+      <div class="tdlightpadded para scrollable">
+Existing distributed asynchronous graph processing systems employ checkpointing to capture globally consistent snapshots and rollback all machines to most recent checkpoint to recover from machine failures. In this paper we argue that recovery in distributed asynchronous graph processing does not require the entire execution state to be rolled back to a globally consistent state due to the relaxed asynchronous execution semantics. We define the properties required in the recovered state for it to be usable for correct asynchronous processing and develop CoRAL a lightweight checkpointing and recovery algorithm. First, this algorithm carries out confined recovery that only rolls back graph execution states of the failed machines to affect recovery. Second, it relies upon lightweight checkpoints that capture locally consistent snapshots with a reduced peak network bandwidth requirement. Our experiments using real-world graphs show that our technique recovers from failures and finishes processing 1.5-3.2x faster compared to the traditional asynchronous checkpointing and recovery mechanism when failures impact 6-37% of the machines in the cluster. Moreover, capturing locally consistent snapshots significantly reduces intermittent high bandwidth usage required to save the snapshots -- the average reduction in 99th percentile bandwidth is 22-51% to maintain 1-6 snapshot replicas.
+      </div>
+    </div>
+
+    </td>
+  </tr>
+
+  <tr>
+    <td class="para tdtopright" style="padding-right: 10px; border-right: .5px solid #a8a8a8;"><b>USENIX<br>ATC '16</b></td>
+    <td class="para" style="padding-left: 10px;">
+      Load the Edges You Need: A Generic I/O Optimization for Disk-based Graph Processing <br>  
+      Keval Vora, Guoqing Xu, and Rajiv Gupta <br>
+      USENIX Annual Technical Conference, <br>
+      Pages 507-522, Denver, Colorado, June 2016.      
+
+      &nbsp;&nbsp;&nbsp;
+    
+    [&nbsp;<a href="javascript:void(0)" onclick="lightbox_open('light7', 'fadder');">Abstract</a>&nbsp;]
+    [&nbsp;<a href="https://www.usenix.org/system/files/conference/atc16/atc16_paper-vora.pdf" target="_blank" title="">Paper</a>&nbsp;]
+    [&nbsp;<a href="./contents/talks/DynamicShards-ATC16.pdf" target="_blank" title="">Presentation</a>&nbsp;]
+
+    <div id="light7" class="light tdlightpadded">
+      <div class="tdborderbottom tdcolor tdbig tdlightpadded tdcenter">Load the Edges You Need: A Generic I/O Optimization for Disk-based Graph Processing</div>
+      <div class="tdlightpadded para scrollable">
+        Single-PC, disk-based processing of big graphs has recently gained
+much popularity. At the core of an efficient disk-based system is a
+well-designed partition structure that can minimize random disk
+accesses.  All existing systems use <em>static partitions</em> that are
+created before processing starts. These partitions have static layouts
+and are loaded entirely into memory in every single iteration even though
+ much of the edge data is not changed across many iterations, causing these
+unchanged edges to have <em>zero new impact</em> on the computation of
+vertex values.
+<br><br>
+This work provides a general optimization that removes this I/O
+inefficiency by employing <em>dynamic partitions</em> whose layouts are
+dynamically adjustable. We have implemented this optimization in
+GraphChi -- a representative out-of-core vertex-centric graph 
+system -- which sped up GraphChi by 1.5-2.8x on six large 
+graphs. Our idea is generally applicable to other systems as well.
+      </div>
+    </div>
+
+    </td>
+  </tr>
+
+  <tr>
+    <td class="para tdtopright" style="padding-right: 10px; border-right: .5px solid #a8a8a8;"><b>TACO '16</b></td>
+    <td class="para" style="padding-left: 10px;">
+    Synergistic Analysis of Evolving Graphs <br>
+    Keval Vora, Rajiv Gupta, and Guoqing Xu <br>
+    ACM Transactions on Architecture and Code Optimization, <br>
+    Volume 13, Issue 4, Article No. 32, Pages 32:1–32:27, December 2016.
+
+   &nbsp;&nbsp;&nbsp;
+    
+    [&nbsp;<a href="javascript:void(0)" onclick="lightbox_open('light6', 'fadder');">Abstract</a>&nbsp;]
+    <!-- [&nbsp;<a href="http://dl.acm.org/authorize?N26339" target="_blank" title="">Paper</a>&nbsp;] -->
+    [&nbsp;<a href="./contents/papers/graph-taco.pdf" target="_blank" title="">Paper</a>&nbsp;]
+    <!-- <a href="./contents/ASPIRE-OOPSLA14.pdf" target="_blank" title="">Presentation</a>&nbsp;&nbsp; -->
+
+    <div id="light6" class="light tdlightpadded">
+      <div class="tdborderbottom tdcolor tdbig tdlightpadded tdcenter">Synergistic Analysis of Evolving Graphs</div>
+      <div class="tdlightpadded para scrollable">
+        Evolving graph processing involves repeating analyses, that are often iterative, over multiple snapshots of the graph corresponding to different points in time. Since the snapshots of an evolving graph share a great number of vertices and edges, traditional approaches that process these snapshots one at a time without exploiting this overlap contain much wasted effort on both data loading and computation, making them extremely inefficient. In this paper, we identify major sources of inefficiencies and present two optimization techniques to address them. First, we propose a technique for <em>amortizing the fetch cost</em> by merging fetching of values for different snapshots of the same vertex. Second, we propose a technique for <em>amortizing the processing cost</em> by feeding values computed by earlier snapshots into later snapshots. We have implemented these optimizations in two distributed graph processing systems, namely GraphLab and ASPIRE. Our experiments with multiple real evolving graphs and algorithms show that, on average fetch amortization speeds up execution of GraphLab and ASPIRE by 5.2x and 4.1x respectively. Amortizing the processing cost yields additional average speedups of 2x and 7.9x respectively.      
+      </div>
+    </div>
+
+    </td>
+  </tr>
+
+  <tr>
+    <td class="para tdtopright" style="padding-right: 10px; border-right: .5px solid #a8a8a8;"><b>HPDC '16</b></td>
+    <!--<td width="1%" class="tdspaced para" style="vertical-align: text-top; ">1.</td>-->
+    <td class="para" style="padding-left: 10px;">
+      Efficient Processing of Large Graphs via Input Reduction <br>
+      Amlan Kusum, Keval Vora, Rajiv Gupta, and Iulian Neamtiu <br>
+      25th ACM International Symposium on High-Performance Parallel and Distributed Computing, <br>
+      Pages 245-257, Kyoto, Japan, May-June 2016.      
+
+    &nbsp;&nbsp;&nbsp;
+
+    [&nbsp;<a href="javascript:void(0)" onclick="lightbox_open('light8', 'fadder');">Abstract</a>&nbsp;]
+    <!-- [&nbsp;<a href="http://dl.acm.org/authorize?N15818" target="_blank" title="">Paper</a>&nbsp;] -->
+    [&nbsp;<a href="./contents/papers/inputreduction-hpdc16.pdf" target="_blank" title="">Paper</a>&nbsp;]
+    [&nbsp;<a href="./contents/talks/InputReduction-HPDC16.pdf" target="_blank" title="">Presentation</a>&nbsp;]
+
+    <div id="light8" class="light tdlightpadded">
+      <div class="tdborderbottom tdcolor tdbig tdlightpadded tdcenter">Efficient Processing of Large Graphs via Input Reduction</div>
+      <div class="tdlightpadded para scrollable">
+Large-scale parallel graph analytics involves executing iterative algorithms (e.g., PageRank, Shortest Paths, etc.) that are both data- and compute-intensive. In this work we construct faster versions of iterative graph algorithms from their original counterparts using input graph reduction. A large input graph is transformed into a small graph using a sequence of <em>input reduction</em> transformations. Savings in execution time are achieved using our <em>two phased processing model</em> that effectively runs the original iterative algorithm in two phases: first, using the reduced input graph to gain savings in execution time; and second, using the original input graph along with the results from the first phase for computing precise results. 
+We propose several <em>input reduction transformations</em> and identify the <em>structural and non-structural properties</em> that they guarantee, which in turn are used to ensure the correctness of results while using our two phased processing model. We further present a <em>unified input reduction algorithm</em> that efficiently applies a <em>non-interfering</em> sequence of simple <em>local</em> input reduction transformations. Our experiments show that our transformation techniques enable significant reductions in execution time (1.25x-2.14x) while achieving precise final results for most of the algorithms. For cases where precise results cannot be achieved, the relative error remains very small (at most 0.065).
+      </div>
+    </div>
+
+    </td>
+  </tr>
+
+<!--  <tr><td><br/></td></tr> -->
+<!--  <tr><td colspan="2"><span class="tdbig tdcolor">OTHER AREAS</span><br></td> </tr> -->
+
+  <tr>
+    <td class="para tdtopright" style="padding-right: 10px; border-right: .5px solid #a8a8a8;"><b>OOPSLA '15</b></td>
+    <!--<td width="1%" class="tdspaced para" style="vertical-align: text-top; ">6.</td>-->
+    <td class="para" style="padding-left: 10px;">
+    RAIVE: <b>R</b>untime <b>A</b>ssessment of Floating-Point <b>I</b>nstability by <b>Ve</b>ctorization <br>
+    Wen-Chuan Lee, Tao Bao, Yunhui Zheng, Xiangyu Zhang, Keval Vora, and Rajiv Gupta <br>
+    ACM SIGPLAN International Conference on Object Oriented Programming Systems, Languages and Applications, <br/>
+    Pages 623-638, Pittsburgh, Pennsylvania, October 2015.
+
+    &nbsp;&nbsp;&nbsp;   
+ 
+    [&nbsp;<a href="javascript:void(0)" onclick="lightbox_open('light5', 'fadder');">Abstract</a>&nbsp;]
+    [&nbsp;<a href="http://dl.acm.org/authorize?N07101" target="_blank" title="">Paper</a>&nbsp;]
+
+    <div id="light5" class="light tdlightpadded">
+      <div class="tdborderbottom tdcolor tdbig tdlightpadded tdcenter">RAIVE: <b>R</b>untime <b>A</b>ssessment of Floating-Point <b>I</b>nstability by <b>V</b>ectorization</div>
+      <div class="tdlightpadded para scrollable">
+      Floating point representation has limited precision and inputs to floating point programs may also have errors. Consequently, during execution, errors are introduced, propagated, and accumulated, leading to unreliable outputs. We call this the <em>instability problem</em>. We propose RAIVE, a technique that identifies <em>output variations</em> of a floating point execution in the presence of instability. RAIVE transforms every floating point value to a vector of multiple values – the values added to create the vector are obtained by introducing artificial errors that are upper bounds of actual errors. The propagation of artificial errors models the propagation of actual errors. When values in vectors result in discrete execution differences (e.g., following different paths), the execution is forked to capture the resulting output variations. Our evaluation shows that RAIVE can precisely capture output variations. Its overhead (340%) is 2.43 times lower than the state of the art.
+      </div>
+    </div>
+
+    </td>
+  </tr>
+
+  <tr>
+    <td class="para tdtopright" style="padding-right: 10px; border-right: .5px solid #a8a8a8;"><b>CLUSTER '15</b></td>
+    <!--<td width="1%" class="tdspaced para" style="vertical-align: text-top; ">4.</td>-->
+    <td class="para" style="padding-left: 10px;">
+    Optimizing Caching DSM for Distributed Software Speculation <br>
+    Sai Charan Koduru, Keval Vora, and Rajiv Gupta <br>
+    IEEE International Conference on Cluster Computing, <br/>
+    Pages 452-455, Chicago, Illinois, September 2015.
+
+    &nbsp;&nbsp;&nbsp;
+
+    [&nbsp;<a href="javascript:void(0)" onclick="lightbox_open('light4', 'fadder');">Abstract</a>&nbsp;]
+    [&nbsp;<a href="http://ieeexplore.ieee.org/xpl/articleDetails.jsp?arnumber=7307615" target="_blank" title="">Paper</a>&nbsp;]
+
+    <div id="light4" class="light tdlightpadded">
+      <div class="tdborderbottom tdcolor tdbig tdlightpadded tdcenter">Optimizing Caching DSM for Distributed Software Speculation</div>
+      <div class="tdlightpadded para scrollable">
+      Clusters with caching DSMs deliver programmability and performance by supporting shared-memory programming and tolerate remote I/O latencies via caching. The input to a data parallel program is partitioned across the cluster while the DSM transparently fetches and caches remote data as needed. Irregular applications, however, are challenging to parallelize because the input related data dependences that manifest at runtime require use of <em>speculation</em> for correct parallel execution. By speculating that there are no input related cross iteration dependences, private copies of the input can be processed by parallelizing the loop; the absence of dependences is validated before committing the computed results. We show that while caching helps tolerate long communication latencies in irregular data-parallel applications, using a cached values in a computation can lead to misspeculation and thus aggressive caching can degrade performance due to increased misspeculation rate. We present optimizations for distributed speculation on caching based DSMs that decrease the cost of misspeculation check and speed up the re-execution of misspeculated recomputations. Optimized distributed speculation achieves speedups of 2.24x for coloring, 1.71x for connected components, 1.88x for community detection, 1.32x for shortest path, and 1.74x for pagerank over unoptimized speculation.
+      </div>
+    </div>
+
+    </td>
+  </tr>
+
+
+    <tr>
+    <td class="para tdtopright" style="padding-right: 10px; border-right: .5px solid #a8a8a8;"><b>OOPSLA '14</b></td>
+    <!--<td width="3%" class="tdspaced para" style="vertical-align: text-top; ">3.</td>-->
+    <td class="para" style="padding-left: 10px;">
+    ASPIRE: Exploiting <b>As</b>ynchronous <b>P</b>arallelism in <b>I</b>terative Algorithms using a <b>Re</b>laxed Consistency based DSM <br>
+    Keval Vora, Sai Charan Koduru, and Rajiv Gupta <br>
+    ACM SIGPLAN International Conference on Object Oriented Programming Systems, Languages and Applications, <br>
+    Pages 861-878, Portland, Oregon, October 2014.
+
+    &nbsp;&nbsp;&nbsp;
+    
+    [&nbsp;<a href="javascript:void(0)" onclick="lightbox_open('light3', 'fadder');">Abstract</a>&nbsp;]
+    <!-- [&nbsp;<a href="http://dl.acm.org/authorize?N82401" target="_blank" title="">Paper</a>&nbsp;] -->
+    [&nbsp;<a href="./contents/papers/aspire-oopsla14.pdf" target="_blank" title="">Paper</a>&nbsp;]
+    [&nbsp;<a href="./contents/talks/ASPIRE-OOPSLA14.pdf" target="_blank" title="">Presentation</a>&nbsp;]
+    <!-- [&nbsp;<a href="http://www.infoq.com/presentations/aspire-dsm" target="_blank" title="">Video</a>&nbsp;] -->
+
+    <div id="light3" class="light tdlightpadded">
+      <div class="tdborderbottom tdcolor tdbig tdlightpadded tdcenter">ASPIRE: Exploiting <b>As</b>ynchronous <b>P</b>arallelism in <b>I</b>terative Algorithms using a <b>Re</b>laxed Consistency based DSM</div>
+      <div class="tdlightpadded para scrollable">
+      Many vertex-centric graph algorithms can be expressed using asynchronous parallelism by relaxing certain read-after-write data dependences and allowing threads to compute vertex values using stale (i.e., not the most recent) values of their neighboring vertices. We observe that on distributed shared memory systems, by converting synchronous algorithms into their asynchronous counterparts, algorithms can be made tolerant to high inter-node communication latency. However, high inter-node communication latency can lead to excessive use of stale values causing an increase in the number of iterations required by the algorithms to converge. Although by using bounded staleness we can restrict the slowdown in the rate of convergence, this also restricts the ability to tolerate communication latency. In this paper we design a <em>relaxed memory consistency model</em> and <em>consistency protocol</em> that simultaneously tolerate communication latency and minimize the use of stale values. This is achieved via a coordinated use of <em>best effort refresh</em> policy and <em>bounded staleness</em>. We demonstrate that  for a range of asynchronous graph algorithms and PDE solvers, on an average, our approach outperforms algorithms based upon: prior relaxed memory models that allow stale values by at least 2.27x; and Bulk Synchronous Parallel (BSP) model by 4.2x. We also show that our approach frequently outperforms GraphLab, a popular distributed graph processing framework.
+      </div>
+    </div>
+
+    </td>
+  </tr>
+
+
+  <tr>
+    <td class="para tdtopright" style="padding-right: 10px; border-right: .5px solid #a8a8a8;"><b>HPDC '14</b></td>
+    <!--<td width="1%" class="tdspaced para" style="vertical-align: text-top; ">2.</td>-->
+    <td class="para" style="padding-left: 10px;">
+    CuSha: Vertex-Centric Graph Processing on GPUs <br>
+    Farzad Khorasani, Keval Vora, Rajiv Gupta, and Laxmi N. Bhuyan <br>
+    23rd ACM International Symposium on High Performance Parallel and Distributed Computing, <br>
+    Pages 239-251, Vancouver, Canada, June 2014.
+
+    &nbsp;&nbsp;&nbsp;
+    
+    [&nbsp;<a href="javascript:void(0)" onclick="lightbox_open('light2', 'fadder');">Abstract</a>&nbsp;]
+    <!-- [&nbsp;<a href="http://dl.acm.org/authorize?N71266" target="_blank" title="">Paper</a>&nbsp;] -->
+    [&nbsp;<a href="./contents/papers/cusha-hpdc14.pdf" target="_blank" title="">Paper</a>&nbsp;]
+    [&nbsp;<a href="./contents/talks/CuSha-HPDC14.pdf" target="_blank" title="">Presentation</a>&nbsp;]
+<!--<a href="http://farkhor.github.io/CuSha/" target="blank">Source</a>&nbsp;&nbsp; -->
+  
+    <div id="light2" class="light tdlightpadded">
+      <div class="tdborderbottom tdcolor tdbig tdlightpadded tdcenter">CuSha: Vertex-Centric Graph Processing on GPUs</div>
+      <div class="tdlightpadded para scrollable">
+      Vertex-centric graph processing is employed by many popular algorithms (e.g., PageRank) due to its simplicity and efficient use of asynchronous parallelism. The high compute power provided by SIMT architecture presents an opportunity for accelerating these algorithms using GPUs. Prior works of graph processing on a GPU employ <em>Compressed Sparse Row</em> (CSR) form for its space-efficiency; however, CSR suffers from irregular memory accesses and GPU underutilization that limit its performance. In this paper, we present CuSha, a CUDA-based graph processing framework that overcomes the above obstacle via use of two novel graph representations: <em>G-Shards</em> and <em>Concatenated Windows</em> (CW). G-Shards uses a concept recently introduced for non-GPU systems that organizes a graph into autonomous sets of ordered edges called <em>shards</em>. CuSha's mapping of GPU hardware resources on to shards allows fully coalesced memory accesses. CW is a novel representation that enhances the use of shards to achieve higher GPU utilization for processing <em>sparse graphs</em>. Finally, CuSha fully utilizes the GPU power by processing multiple shards in parallel on GPU's streaming multiprocessors. For ease of programming, CuSha allows the user to define the vertex-centric computation and plug it into its framework for parallel processing of large graphs. Our experiments show that CuSha provides significant speedups over the state-of-the-art CSR-based virtual warp-centric method for processing graphs on GPUs.
+      </div>
+    </div> 
+
+   </td>
+  </tr>
+
+
+  <tr>
+    <td class="para tdtopright" style="padding-right: 10px; padding-top: .7em; border-right: .5px solid #a8a8a8;"><b>HIPS '14</b></td>
+    <td class="para" style="padding-left: 10px;">
+    ABC<sup>2</sup>: <b>A</b>daptively <b>B</b>alancing <b>C</b>omputation &amp; <b>C</b>ommunication in a DSM cluster of Multicores for Irregular Applications <br>
+    Sai Charan Koduru, Keval Vora, and Rajiv Gupta <br>
+    Workshop on High-Level Parallel Programming Models and Supportive Environments, <br>
+    Pages 391-400, in IEEE IPDPSW Proceedings, Phoenix, May 2014.
+
+    &nbsp;&nbsp;&nbsp;
+
+    [&nbsp;<a href="javascript:void(0)" onclick="lightbox_open('light1', 'fadder');">Abstract</a>&nbsp;]
+    [&nbsp;<a href="http://dx.doi.org/10.1109/IPDPSW.2014.51" target="_blank" title="">Paper</a>&nbsp;]
+
+    <div id="light1" class="light tdlightpadded">
+      <div class="tdborderbottom tdcolor tdbig tdlightpadded tdcenter">ABC<sup>2</sup>: <b>A</b>daptively <b>B</b>alancing <b>C</b>omputation &amp; <b>C</b>ommunication in a DSM cluster of Multicores for Irregular Applications</div>
+      <div class="tdlightpadded para scrollable">
+      Graph-based applications have become increasingly important in many application domains. The large graph sizes offer data level parallelism at a scale that makes it attractive to run such applications on distributed shared memory (DSM) based modern clusters composed of multicore machines. Our analysis of several graph applications that rely on speculative parallelism or asynchronous parallelism shows that the balance between computation and communication differs between applications. In this paper, we study this balance in the context of DSMs and exploit the multiple cores present in modern multicore machines by creating three kinds of threads which allows us to dynamically balance computation and communication: compute threads to exploit data level parallelism in the computation; fetch threads that replicate data into object-stores before it is accessed by compute threads; and update threads that make results computed by compute threads visible to all compute threads by writing them to DSM. We observe that the best configuration for above mechanisms varies across different inputs in addition to the variation across different applications. To this end, we design ABC<sup>2</sup>: a runtime algorithm that automatically configures the DSM using simple runtime information such as: observed object prefetch and update queue lengths. This runtime algorithm achieves speedups close to that of the best hand-optimized configurations.
+      </div>
+    </div>
+    </td>
+  </tr>
+
+</tbody></table></div>
+
+</div>
+
+<div style="width: 0px; margin-left: auto; margin-right: auto;">
+        <script type='text/javascript' id='clustrmaps' src='//cdn.clustrmaps.com/map_v2.js?cl=080808&w=0&t=n&d=wg5dU75pEoTNeRwRlRpo5gllGNgsOp_6ljRtW2lhSBM&co=ffffff&cmo=3acc3a&cmn=ff5353&ct=808080'></script>
+</div>
+
+</div>
+
+	  </div><!-- end container -->
+	</div><!-- end main-wrap -->
+</div>
+	<!--<div id="footer"/>-->
+
+</body></html>
